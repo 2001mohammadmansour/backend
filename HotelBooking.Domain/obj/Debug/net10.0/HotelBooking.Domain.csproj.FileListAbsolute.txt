@@ -1,0 +1,12 @@
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\bin\Debug\net10.0\HotelBooking.Domain.deps.json
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\bin\Debug\net10.0\HotelBooking.Domain.dll
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\bin\Debug\net10.0\HotelBooking.Domain.pdb
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.csproj.AssemblyReference.cache
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.AssemblyInfoInputs.cache
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.AssemblyInfo.cs
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.csproj.CoreCompileInputs.cache
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.dll
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\refint\HotelBooking.Domain.dll
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\HotelBooking.Domain.pdb
+C:\Users\2001m\Desktop\front back\back\HotelBooking.Domain\obj\Debug\net10.0\ref\HotelBooking.Domain.dll
